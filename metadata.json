@@ -1,0 +1,6 @@
+{
+  "name": "Text to Speech Converter",
+  "description": "Convert text into high-quality spoken audio with voice selection and download support for MP3 and WAV formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
